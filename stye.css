@@ -1,0 +1,21 @@
+.grid-container{
+    display: grid;
+    grid-template-columns: auto auto auto ;
+    background-color: grey;
+    padding: 5px;
+}
+
+/* desiging all grid cell */
+.grid-item{
+    background-color: red;
+    border: 1px solid black;
+    padding: 20px;
+    font-size: 30px;
+    text-align: center;
+}
+
+h1{
+    color: green;
+   text-align: center;
+}
+
